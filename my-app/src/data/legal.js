@@ -7,7 +7,7 @@
       {
         title: "1. Introduction",
         paragraphs: [
-          "Ace Group of Companies and Ace the Academia are committed to protecting personal information in line with South Africa's Protection of Personal Information Act 4 of 2013, commonly known as POPIA.",
+          "Ace the Academia is committed to protecting personal information in line with South Africa's Protection of Personal Information Act 4 of 2013, commonly known as POPIA.",
           "This policy explains what we collect, why we collect it and how we protect it when you visit our website, contact us or register for a programme."
         ]
       },
@@ -54,7 +54,7 @@
       },
       {
         title: "2. Services Offered",
-        paragraphs: ["Ace Group of Companies operates several business divisions. Ace the Academia offers educational programmes, live online bootcamps and training events, including the AI n8n Automation Bootcamp."]
+        paragraphs: ["Ace the Academia offers educational programmes, live online bootcamps and training events powered by Artificial Intelligence and Technology."]
       },
       {
         title: "3. Registration and Enrolment",
@@ -78,7 +78,7 @@
       },
       {
         title: "8. Limitation of Liability",
-        paragraphs: ["To the fullest extent permitted by South African law, Ace Group and Ace the Academia are not liable for indirect, incidental or consequential losses arising from website use or programme participation."]
+        paragraphs: ["To the fullest extent permitted by South African law, Ace the Academia is not liable for indirect, incidental or consequential losses arising from website use or programme participation."]
       },
       {
         title: "9. Governing Law",

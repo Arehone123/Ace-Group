@@ -24,7 +24,7 @@ export default function About() {
         lead="Ace the Academia is committed to transforming how people learn by harnessing the power of AI and Technology to create accessible, engaging and measurable educational experiences across Africa."
       >
         <a href={links.linkedin} target="_blank" rel="noreferrer" className="btn btn-primary">View LinkedIn</a>
-        <RouteLink to="/divisions" className="btn btn-secondary">See Divisions</RouteLink>
+        <RouteLink to="/events" className="btn btn-secondary">See Bootcamps</RouteLink>
       </PageHeader>
 
       <section className="split-section align-start">

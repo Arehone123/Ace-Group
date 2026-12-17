@@ -14,7 +14,7 @@ export default function Contact() {
       <PageHeader
         eyebrow="Contact"
         title="Let's start a conversation."
-        lead="Reach out for programme enquiries, partnerships, learning support or any questions about our AI-powered educational offerings."
+        lead="Reach out for bootcamp enquiries, partnerships, learning support or any questions about Ace the Academia."
       />
 
       <section className="contact-page-grid">

@@ -23,7 +23,6 @@ export default function Footer() {
           <div>
             <h2>Explore</h2>
             <RouteLink to="/about">About</RouteLink>
-            <RouteLink to="/divisions">Programmes</RouteLink>
             <RouteLink to="/tutoring">Tutoring</RouteLink>
             <RouteLink to="/events">Events</RouteLink>
             <RouteLink to="/contact">Contact</RouteLink>

@@ -1,8 +1,6 @@
 import Layout from "./Layout";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-import DivisionDetail from "./pages/DivisionDetail";
-import Divisions from "./pages/Divisions";
 import Events from "./pages/Events";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
@@ -19,8 +17,6 @@ export const routes = [
     children: [
       { index: true, element: <Home /> },
       { path: "about", element: <About /> },
-      { path: "divisions", element: <Divisions /> },
-      { path: "divisions/:slug", element: <DivisionDetail /> },
       { path: "tutoring", element: <Tutoring /> },
       { path: "events", element: <Events /> },
       { path: "contact", element: <Contact /> },

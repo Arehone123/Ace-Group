@@ -7,7 +7,6 @@ import ThemeToggle from "./ThemeToggle";
 const navItems = [
   { label: "Home", to: "/" },
   { label: "About", to: "/about" },
-  { label: "Divisions", to: "/divisions" },
   { label: "Tutoring", to: "/tutoring" },
   { label: "Events", to: "/events" },
   { label: "Contact", to: "/contact" },

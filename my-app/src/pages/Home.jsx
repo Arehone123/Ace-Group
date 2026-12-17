@@ -26,8 +26,8 @@ export default function Home() {
             {company.name} delivers transformative learning programmes powered by AI and Technology, helping learners, teachers and institutions achieve better outcomes with less friction.
           </p>
           <div className="hero-actions">
-            <RouteLink to="/divisions" className="btn btn-primary">Explore Divisions</RouteLink>
-            <RouteLink to="/events" className="btn btn-secondary">View Bootcamp</RouteLink>
+            <RouteLink to="/events" className="btn btn-primary">View Bootcamps</RouteLink>
+            <RouteLink to="/about" className="btn btn-secondary">Learn More</RouteLink>
           </div>
         </div>
         <div className="hero-media" aria-label="Ace Group visual identity">
