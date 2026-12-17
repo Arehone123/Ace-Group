@@ -7,14 +7,14 @@ export default function Divisions() {
   return (
     <>
       <Seo
-        title="Our Divisions | Ace Group"
-        description="Two focused divisions under Ace Group: Academy and Educational Technology, delivering quality education and learning platforms across Africa."
+        title="What We Offer | Ace the Academia"
+        description="Ace the Academia programmes and services: AI-powered learning, professional certifications and institutional training for Africa."
         path="/divisions"
       />
       <PageHeader
-        eyebrow="Ace Group divisions"
-        title="Focused business lines with one shared standard."
-        lead="Move through each division to understand what it offers, who it serves and where it fits inside the wider Ace Group vision."
+        eyebrow="Our programmes"
+        title="Quality education powered by Artificial Intelligence and Technology."
+        lead="Discover how Ace the Academia combines excellence in teaching with cutting-edge technology to create transformative learning experiences."
       />
 
       <section className="section-block">
@@ -34,24 +34,24 @@ export default function Divisions() {
 
       <section className="split-section">
         <div>
-          <p className="eyebrow">Engagement model</p>
-          <h2>From first conversation to working system.</h2>
+          <p className="eyebrow">Our methodology</p>
+          <h2>Learning powered by intelligence.</h2>
         </div>
         <div className="process-grid">
           <article>
             <span>01</span>
-            <h3>Understand</h3>
-            <p>We clarify the problem, audience, timeline and constraints before proposing a direction.</p>
+            <h3>Personalize</h3>
+            <p>AI systems learn from each learner to tailor content, pace and difficulty to individual needs.</p>
           </article>
           <article>
             <span>02</span>
-            <h3>Shape</h3>
-            <p>We map the service, programme, platform or workflow into a practical delivery plan.</p>
+            <h3>Engage</h3>
+            <p>Interactive, technology-enhanced experiences that make learning practical and enjoyable.</p>
           </article>
           <article>
             <span>03</span>
-            <h3>Build</h3>
-            <p>We deliver in clear stages, review the work and prepare it for handover or growth.</p>
+            <h3>Measure</h3>
+            <p>Real-time analytics help teachers and learners understand progress and adjust strategies.</p>
           </article>
         </div>
       </section>

@@ -4,7 +4,7 @@ import RouteLink from "../components/RouteLink";
 import Seo from "../components/Seo";
 
 const proofPoints = [
-  { value: "2", label: "Operating divisions" },
+  { value: "AI-Powered", label: "Learning Programmes" },
   { value: "2024", label: "Established in South Africa" },
   { value: "6", label: "Bootcamp weeks" },
   { value: "R720", label: "Current programme price" },
@@ -14,16 +14,16 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Ace Group | Ace the Academia — Quality Education and EdTech in South Africa"
-        description="Ace Group of Companies and Ace the Academia: quality education programmes and educational technology platforms in South Africa."
+        title="Ace the Academia — Education Powered by AI and Technology"
+        description="Ace the Academia: transformative education programmes and AI-powered learning solutions in South Africa."
         path="/"
       />
       <section className="home-hero">
         <div className="hero-copy">
           <p className="eyebrow">{company.location} | {company.established}</p>
-          <h1>Quality education and educational technology built for real-world impact.</h1>
+          <h1>Advancing education with Artificial Intelligence and Technology.</h1>
           <p className="hero-lead">
-            {company.name} delivers transformative learning programmes and digital platforms that help learners, teachers and institutions achieve better outcomes with less friction.
+            {company.name} delivers transformative learning programmes powered by AI and Technology, helping learners, teachers and institutions achieve better outcomes with less friction.
           </p>
           <div className="hero-actions">
             <RouteLink to="/divisions" className="btn btn-primary">Explore Divisions</RouteLink>
@@ -62,40 +62,43 @@ export default function Home() {
 
       <section className="section-block">
         <div className="section-heading">
-          <p className="eyebrow">What we do</p>
-          <h2>Two divisions. One operating standard.</h2>
-          <p>Academy and Educational Technology both share the same commitment to useful products, careful delivery and measurable outcomes in education.</p>
+          <p className="eyebrow">Our approach</p>
+          <h2>AI and Technology at the heart of education.</h2>
+          <p>We combine proven pedagogical methods with cutting-edge Artificial Intelligence and Technology to create learning experiences that are engaging, measurable and impactful.</p>
         </div>
-        <div className="service-grid">
-          {services.map((service) => (
-            <RouteLink to={`/divisions/${service.slug}`} className="service-card" key={service.slug}>
-              <span className="service-number">{service.number}</span>
-              <span className="service-code">{service.shortCode}</span>
-              <h3>{service.name}</h3>
-              <p>{service.summary}</p>
-              <span className="text-link">Learn more</span>
-            </RouteLink>
-          ))}
+        <div className="principles-list">
+          <article>
+            <h3>Intelligent Learning</h3>
+            <p>AI-powered systems that adapt to individual learner needs and optimize outcomes.</p>
+          </article>
+          <article>
+            <h3>Technology-Enhanced</h3>
+            <p>Digital platforms that make quality education accessible to everyone, everywhere.</p>
+          </article>
+          <article>
+            <h3>Outcome-Focused</h3>
+            <p>Programmes designed with clear results in mind, measured and refined continuously.</p>
+          </article>
         </div>
       </section>
 
       <section className="split-section">
         <div>
-          <p className="eyebrow">Why Ace</p>
-          <h2>Education focused. Outcomes-driven. Practical execution.</h2>
+          <p className="eyebrow">Why Ace the Academia</p>
+          <h2>Education. Technology. Intelligence. Impact.</h2>
         </div>
         <div className="principles-list">
           <article>
-            <h3>Local realities first</h3>
-            <p>We design with South African learners, teachers and institutions, considering real constraints and opportunities.</p>
+            <h3>Built for Africa</h3>
+            <p>Designed with South African learners and institutions in mind, understanding local needs and leveraging global best practices.</p>
           </article>
           <article>
-            <h3>Academy plus technology</h3>
-            <p>Our strongest work connects quality teaching with digital tools that enhance learning and measurement.</p>
+            <h3>AI-Driven Excellence</h3>
+            <p>We use Artificial Intelligence to personalize learning, predict outcomes and continuously improve our programmes.</p>
           </article>
           <article>
-            <h3>Clear pathways to action</h3>
-            <p>From bootcamp enrolment to programme enquiries, every entry point leads to real engagement and outcomes.</p>
+            <h3>Real-World Results</h3>
+            <p>From bootcamp enrolment to learner success, we focus on measurable outcomes that matter.</p>
           </article>
         </div>
       </section>

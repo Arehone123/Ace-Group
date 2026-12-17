@@ -14,7 +14,7 @@ export default function Footer() {
       <div className="footer-main">
         <div>
           <RouteLink to="/" className="footer-brand">
-            Ace Group
+            Ace the Academia
           </RouteLink>
           <p>{company.tagline}</p>
         </div>
@@ -23,7 +23,7 @@ export default function Footer() {
           <div>
             <h2>Explore</h2>
             <RouteLink to="/about">About</RouteLink>
-            <RouteLink to="/divisions">Divisions</RouteLink>
+            <RouteLink to="/divisions">Programmes</RouteLink>
             <RouteLink to="/tutoring">Tutoring</RouteLink>
             <RouteLink to="/events">Events</RouteLink>
             <RouteLink to="/contact">Contact</RouteLink>

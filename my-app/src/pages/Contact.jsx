@@ -7,14 +7,14 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact Ace Group | Ace the Academia"
-        description="Get in touch with Ace Group for programme support, division enquiries, partnerships, software work or AI automation projects. Reach us on WhatsApp or email."
+        title="Contact Ace the Academia"
+        description="Get in touch with Ace the Academia for programme support, partnerships, learning enquiries and more. Reach us on WhatsApp or email."
         path="/contact"
       />
       <PageHeader
         eyebrow="Contact"
-        title="Start with a clear message. We will route it to the right division."
-        lead="Reach out for programme support, division enquiries, partnerships, software work or AI automation projects."
+        title="Let's start a conversation."
+        lead="Reach out for programme enquiries, partnerships, learning support or any questions about our AI-powered educational offerings."
       />
 
       <section className="contact-page-grid">

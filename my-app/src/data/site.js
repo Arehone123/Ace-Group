@@ -8,72 +8,44 @@
 };
 
 export const company = {
-  name: "Ace Group",
-  legalName: "Ace Group of Companies",
+  name: "Ace the Academia",
+  legalName: "Ace the Academia",
   academy: "Ace the Academia",
   location: "South Africa",
   established: "2024",
-  tagline: "Quality education and educational technology built from South Africa for Africa.",
+  tagline: "Advancing education with Artificial Intelligence and Technology.",
 };
 
+// Services array kept for backwards compatibility with routing
 export const services = [
   {
     slug: "education",
     number: "01",
     shortCode: "ED",
     name: "Academy",
-    summary: "Transformative learning programmes, academic support and institutional training.",
+    summary: "Transformative learning programmes powered by AI and Technology.",
     tagline: ["Transforming", "Learning", "Across Africa"],
-    intro: "We partner with learners, schools, universities and organisations to make high-quality education more accessible, practical and measurable.",
+    intro: "We partner with learners, schools, universities and organisations to make high-quality education more accessible, practical and measurable through Artificial Intelligence and Technology.",
     overview: [
       "Ace the Academia is built on the belief that access to quality learning should be practical, contextual and empowering.",
-      "The division supports every stage of the learning journey, from foundational academic support to professional certification and corporate training.",
-      "Our work combines curriculum design, facilitation and learner support so programmes are not only well presented, but useful in real life."
+      "We harness Artificial Intelligence and Technology to support every stage of the learning journey, from foundational academic support to professional certification and corporate training.",
+      "Our work combines curriculum design, AI-powered facilitation and learner support so programmes are not only well presented, but useful in real life."
     ],
     pillars: [
-      { title: "Curriculum Design", text: "Learning frameworks aligned to local needs and international standards." },
-      { title: "Institution Partnerships", text: "Collaborative programmes for schools, colleges, universities and training centres." },
+      { title: "AI-Enhanced Learning", text: "Intelligent systems that adapt to learner needs and pace." },
+      { title: "Technology Integration", text: "Digital tools that make education accessible, engaging and measurable." },
       { title: "Community Impact", text: "Education work designed to uplift learners and the communities around them." }
     ],
     offerings: [
       "K-12 academic support",
       "Professional certification",
-      "Corporate training",
+      "AI-powered training programmes",
       "Curriculum consulting",
-      "Learnerships and internships",
+      "Tech-enabled learning",
       "Assessment solutions"
     ],
-    stats: ["5+ programme types", "South African reach", "Est. 2024"],
+    stats: ["5+ programme types", "South African reach", "AI-powered"],
     quote: "Education is the infrastructure behind every future we want to build."
-  },
-  {
-    slug: "educational-technology",
-    number: "02",
-    shortCode: "ET",
-    name: "Educational Technology",
-    summary: "Digital learning platforms, assessment tools and learner analytics.",
-    tagline: ["Learning", "Meets", "The Digital Age"],
-    intro: "We create education technology that helps learners, teachers and institutions deliver better outcomes with less friction.",
-    overview: [
-      "Ace Group Educational Technology connects pedagogy with digital product design.",
-      "The division builds learning tools that support engagement, measurement, access and teacher visibility.",
-      "Our platforms are designed for South African classrooms, homes and training environments where mobile access and offline resilience matter."
-    ],
-    pillars: [
-      { title: "Learner Engagement", text: "Interactive experiences that make practice and progress easier to sustain." },
-      { title: "Learning Analytics", text: "Dashboards that help educators spot gaps and support learners sooner." },
-      { title: "Accessible Design", text: "Mobile-friendly, low-friction tools for varied devices and connectivity levels." }
-    ],
-    offerings: [
-      "Learner management systems",
-      "Adaptive learning engines",
-      "Content authoring tools",
-      "Digital assessment platforms",
-      "Parent and learner portals",
-      "EdTech consulting"
-    ],
-    stats: ["K-12 and beyond", "Digital learning", "Insight-led"],
-    quote: "Technology should give teachers more time to teach and learners more room to grow."
   }
 ];
 

@@ -14,14 +14,14 @@ export default function About() {
   return (
     <>
       <Seo
-        title="About Ace Group | Ace the Academia"
-        description="Ace Group of Companies is a South African education group focused on transformative learning programmes and educational technology platforms."
+        title="About Ace the Academia"
+        description="Ace the Academia: advancing education in South Africa through Artificial Intelligence, Technology and innovative learning programmes."
         path="/about"
       />
       <PageHeader
-        eyebrow="About Ace Group"
-        title="A South African group focused on education and educational technology."
-        lead="Ace Group delivers quality learning programmes and digital platforms that transform education for learners, teachers and institutions across Africa."
+        eyebrow="About Us"
+        title="Advancing Education with Artificial Intelligence and Technology."
+        lead="Ace the Academia is committed to transforming how people learn by harnessing the power of AI and Technology to create accessible, engaging and measurable educational experiences across Africa."
       >
         <a href={links.linkedin} target="_blank" rel="noreferrer" className="btn btn-primary">View LinkedIn</a>
         <RouteLink to="/divisions" className="btn btn-secondary">See Divisions</RouteLink>
@@ -33,16 +33,16 @@ export default function About() {
           <h2>One group, multiple routes to impact.</h2>
         </div>
         <div className="story-copy">
-          <p>{company.legalName} is a proudly South African education group focused on quality learning and technology-enabled outcomes.</p>
-          <p>The group is structured around two complementary divisions: Ace the Academia, which delivers learning programmes and institutional training; and Educational Technology, which builds digital platforms for learner engagement and measurement. Together they strengthen each other.</p>
-          <p>Our direction is simple: build education services that people can understand, pay for, access and use with confidence.</p>
+          <p>{company.legalName} is a proudly South African education organization dedicated to advancing learning through Artificial Intelligence and Technology.</p>
+          <p>We believe that the future of education lies at the intersection of great teaching and intelligent technology. By combining pedagogical excellence with AI-powered systems, we create learning experiences that are personalized, engaging, and measurable.</p>
+          <p>Our mission is simple: empower learners and educators with AI and Technology to achieve extraordinary outcomes. Everything we build is designed to be accessible, affordable and impactful for South African learners and institutions.</p>
         </div>
       </section>
 
       <section className="section-block muted-section">
         <div className="section-heading">
-          <p className="eyebrow">How we work</p>
-          <h2>Principles that keep the group grounded.</h2>
+          <p className="eyebrow">Our values</p>
+          <h2>Principles that guide our work.</h2>
         </div>
         <div className="value-grid">
           {values.map((value) => (
@@ -59,21 +59,21 @@ export default function About() {
           <span>2024</span>
           <div>
             <h3>Foundation</h3>
-            <p>Ace Group is established with an ambition to connect education, technology and mobility.</p>
+            <p>Ace the Academia is established with a vision to advance education through Artificial Intelligence and Technology.</p>
           </div>
         </div>
         <div className="timeline-item">
           <span>2026</span>
           <div>
-            <h3>Practical training</h3>
-            <p>Ace the Academia launches focused live programmes such as the AI n8n Automation Bootcamp.</p>
+            <h3>AI-Powered programmes</h3>
+            <p>Launch of innovative programmes including the AI n8n Automation Bootcamp, bringing cutting-edge skills to learners.</p>
           </div>
         </div>
         <div className="timeline-item">
           <span>Next</span>
           <div>
-            <h3>Education expansion</h3>
-            <p>Academy and EdTech grow through partnership programmes, platform enhancements and expanded reach across Africa.</p>
+            <h3>Africa-wide impact</h3>
+            <p>Scaling AI-powered learning programmes and platforms to serve more learners and institutions across Africa.</p>
           </div>
         </div>
       </section>

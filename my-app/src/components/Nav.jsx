@@ -38,11 +38,11 @@ export default function Nav({ theme, onToggleTheme }) {
 
   return (
     <header className={`site-header ${isScrolled || isOpen ? "is-solid" : ""}`}>
-      <RouteLink to="/" className="brand" aria-label="Ace Group home">
-        <span className="brand-mark">AG</span>
+      <RouteLink to="/" className="brand" aria-label="Ace the Academia home">
+        <span className="brand-mark">AA</span>
         <span className="brand-copy">
-          <strong>Ace Group</strong>
-          <small>Ace the Academia</small>
+          <strong>Ace the Academia</strong>
+          <small>Education with AI & Technology</small>
         </span>
       </RouteLink>
 
