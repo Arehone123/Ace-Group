@@ -16,6 +16,8 @@ env:
   ADMIN_USERNAME: admin
   ADMIN_EMAIL: admin@aceacademia.com
   ADMIN_PASSWORD: Bootcamp@2026
+  # CORS configuration - allow website domains
+  CORS_ORIGINS: "https://acetheacademia.org,https://www.acetheacademia.org,http://localhost:5173,http://localhost:4010"
 
 concurrency:
   group: deploy-bootcamp-organiser
@@ -63,6 +65,7 @@ jobs:
             -e ADMIN_USERNAME="$ADMIN_USERNAME" \
             -e ADMIN_EMAIL="$ADMIN_EMAIL" \
             -e ADMIN_PASSWORD="$ADMIN_PASSWORD" \
+            -e CORS_ORIGINS="$CORS_ORIGINS" \
             -e NODE_ENV=production \
             "$IMAGE"
 
