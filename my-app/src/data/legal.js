@@ -39,7 +39,7 @@
       },
       {
         title: "8. Contact",
-        paragraphs: ["For privacy queries, contact us at aceacademia2022@gmail.com or WhatsApp 073 929 8456."]
+        paragraphs: ["For privacy queries, contact us at info@acetheacademia.org or WhatsApp 073 929 8456."]
       }
     ]
   },
@@ -86,7 +86,7 @@
       },
       {
         title: "10. Contact",
-        paragraphs: ["For questions about these terms, contact aceacademia2022@gmail.com or WhatsApp 073 929 8456."]
+        paragraphs: ["For questions about these terms, contact info@acetheacademia.org or WhatsApp 073 929 8456."]
       }
     ]
   },

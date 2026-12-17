@@ -2,7 +2,7 @@
   linkedin: "https://www.linkedin.com/company/ace-the-academia/?viewAsMember=true",
   whatsapp: "https://wa.me/27739298456",
   whatsappNumber: "27739298456",
-  email: "aceacademia2022@gmail.com",
+  email: "info@acetheacademia.org",
   phone: "073 929 8456",
 };
 
