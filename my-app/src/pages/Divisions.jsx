@@ -8,7 +8,7 @@ export default function Divisions() {
     <>
       <Seo
         title="Our Divisions | Ace Group"
-        description="Five focused divisions under Ace Group: Education, Software Development, AI and Automation Engineering, eHailing and Transportation, and Educational Technology."
+        description="Two focused divisions under Ace Group: Academy and Educational Technology, delivering quality education and learning platforms across Africa."
         path="/divisions"
       />
       <PageHeader

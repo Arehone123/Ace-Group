@@ -15,13 +15,13 @@ export default function About() {
     <>
       <Seo
         title="About Ace Group | Ace the Academia"
-        description="Ace Group of Companies is a South African multi-sector group connecting education, software, AI automation, mobility and EdTech through focused divisions."
+        description="Ace Group of Companies is a South African education group focused on transformative learning programmes and educational technology platforms."
         path="/about"
       />
       <PageHeader
         eyebrow="About Ace Group"
-        title="A South African group turning capability into practical systems."
-        lead="Ace Group connects learning, software, AI, mobility and education technology through divisions that can operate independently and strengthen each other."
+        title="A South African group focused on education and educational technology."
+        lead="Ace Group delivers quality learning programmes and digital platforms that transform education for learners, teachers and institutions across Africa."
       >
         <a href={links.linkedin} target="_blank" rel="noreferrer" className="btn btn-primary">View LinkedIn</a>
         <RouteLink to="/divisions" className="btn btn-secondary">See Divisions</RouteLink>
@@ -33,9 +33,9 @@ export default function About() {
           <h2>One group, multiple routes to impact.</h2>
         </div>
         <div className="story-copy">
-          <p>{company.legalName} is a proudly South African multi-sector group focused on education, technology and mobility.</p>
-          <p>The group is structured around divisions that solve different problems while sharing skills, systems and standards. Ace the Academia sits at the centre of our education and practical training work.</p>
-          <p>Our direction is simple: build services that people can understand, pay for, access and use with confidence.</p>
+          <p>{company.legalName} is a proudly South African education group focused on quality learning and technology-enabled outcomes.</p>
+          <p>The group is structured around two complementary divisions: Ace the Academia, which delivers learning programmes and institutional training; and Educational Technology, which builds digital platforms for learner engagement and measurement. Together they strengthen each other.</p>
+          <p>Our direction is simple: build education services that people can understand, pay for, access and use with confidence.</p>
         </div>
       </section>
 
@@ -72,8 +72,8 @@ export default function About() {
         <div className="timeline-item">
           <span>Next</span>
           <div>
-            <h3>Division growth</h3>
-            <p>Each division grows around clear offers, stronger systems and partnerships that expand reach.</p>
+            <h3>Education expansion</h3>
+            <p>Academy and EdTech grow through partnership programmes, platform enhancements and expanded reach across Africa.</p>
           </div>
         </div>
       </section>

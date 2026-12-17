@@ -13,7 +13,7 @@ export const company = {
   academy: "Ace the Academia",
   location: "South Africa",
   established: "2024",
-  tagline: "Education, software, AI and mobility ventures built from South Africa for Africa.",
+  tagline: "Quality education and educational technology built from South Africa for Africa.",
 };
 
 export const services = [
@@ -21,12 +21,12 @@ export const services = [
     slug: "education",
     number: "01",
     shortCode: "ED",
-    name: "Education",
+    name: "Academy",
     summary: "Transformative learning programmes, academic support and institutional training.",
     tagline: ["Transforming", "Learning", "Across Africa"],
     intro: "We partner with learners, schools, universities and organisations to make high-quality education more accessible, practical and measurable.",
     overview: [
-      "Ace Group Education is built on the belief that access to quality learning should be practical, contextual and empowering.",
+      "Ace the Academia is built on the belief that access to quality learning should be practical, contextual and empowering.",
       "The division supports every stage of the learning journey, from foundational academic support to professional certification and corporate training.",
       "Our work combines curriculum design, facilitation and learner support so programmes are not only well presented, but useful in real life."
     ],
@@ -47,95 +47,8 @@ export const services = [
     quote: "Education is the infrastructure behind every future we want to build."
   },
   {
-    slug: "software-development",
-    number: "02",
-    shortCode: "SD",
-    name: "Software Development",
-    summary: "Bespoke web, mobile and enterprise systems from concept to deployment.",
-    tagline: ["Engineering", "The Future", "Line by Line"],
-    intro: "We build reliable digital products for founders, institutions and organisations that need software designed around real users and real operating conditions.",
-    overview: [
-      "Ace Group Software Development turns ideas into practical systems with full-stack capability and product thinking.",
-      "We design for African market realities such as data costs, mobile-first users, infrastructure limits and the need for resilient workflows.",
-      "From MVPs to internal business platforms, the division focuses on software that is secure, maintainable and ready to scale."
-    ],
-    pillars: [
-      { title: "Full-Stack Delivery", text: "Modern interfaces, back-end systems, databases and integrations handled end to end." },
-      { title: "Cloud Foundations", text: "Deployment patterns that support reliability, security and future growth." },
-      { title: "Product Thinking", text: "Every build starts with the problem, the user and the operational context." }
-    ],
-    offerings: [
-      "Custom web applications",
-      "Mobile application development",
-      "API and third-party integrations",
-      "Enterprise systems",
-      "DevOps and deployment support",
-      "Legacy system modernisation"
-    ],
-    stats: ["100% custom builds", "MVP to scale", "Security-first"],
-    quote: "Great software should make the work feel lighter, clearer and faster."
-  },
-  {
-    slug: "ai-automation",
-    number: "03",
-    shortCode: "AI",
-    name: "AI and Automation Engineering",
-    summary: "AI workflows, agents and automation systems that reduce manual work.",
-    tagline: ["Machines That", "Think", "Systems That Scale"],
-    intro: "We design intelligent systems that automate repetitive work, connect tools and unlock better decisions across teams.",
-    overview: [
-      "Ace Group AI and Automation Engineering focuses on useful AI: systems tied to clear business outcomes and daily workflow gains.",
-      "The division covers automation strategy, data readiness, AI workflows, agent design and production deployment support.",
-      "Our approach keeps humans in control while giving teams better leverage through systems that can process, route, summarise and act."
-    ],
-    pillars: [
-      { title: "Workflow Automation", text: "Connected workflows that remove repetitive manual steps and handoffs." },
-      { title: "AI Agents", text: "Task-focused assistants that use tools, memory and clear guardrails." },
-      { title: "Data Readiness", text: "Pipelines and structures that make automation dependable over time." }
-    ],
-    offerings: [
-      "AI workflow design",
-      "n8n automation builds",
-      "LLM integration",
-      "Chatbots and virtual agents",
-      "Data pipelines",
-      "AI strategy consulting"
-    ],
-    stats: ["AI-native", "Workflow-first", "Outcome-focused"],
-    quote: "Automation is best when people feel more capable, not more replaced."
-  },
-  {
-    slug: "ehailing-transportation",
-    number: "04",
-    shortCode: "TR",
-    name: "eHailing and Transportation",
-    summary: "Mobility, driver tools and transport technology for South African routes.",
-    tagline: ["Moving", "South Africa", "Forward"],
-    intro: "We are building transport solutions that connect people, drivers and communities through reliable, affordable and safer mobility technology.",
-    overview: [
-      "Ace Group eHailing and Transportation is focused on the future of movement in South Africa.",
-      "The division considers the everyday realities of local roads, safety expectations, connectivity and driver earning potential.",
-      "Beyond rides, the ambition is a transport ecosystem that supports drivers, passengers, corporate travel and delivery networks."
-    ],
-    pillars: [
-      { title: "Driver Empowerment", text: "Tools and structures that help drivers operate with dignity and clarity." },
-      { title: "Passenger Safety", text: "Trust, verification and transparent trip experiences at the centre of the platform." },
-      { title: "Operational Fit", text: "Systems designed around local routes, data costs and real transport behaviour." }
-    ],
-    offerings: [
-      "Passenger eHailing app",
-      "Driver platform",
-      "Corporate transport",
-      "Fleet management",
-      "Freight and delivery",
-      "Safety infrastructure"
-    ],
-    stats: ["South Africa first", "24/7 platform vision", "Driver-centred"],
-    quote: "Every journey matters, and every transport system should respect the people inside it."
-  },
-  {
     slug: "educational-technology",
-    number: "05",
+    number: "02",
     shortCode: "ET",
     name: "Educational Technology",
     summary: "Digital learning platforms, assessment tools and learner analytics.",
