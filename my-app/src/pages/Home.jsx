@@ -1,13 +1,13 @@
 ﻿import heroImage from "../assets/hero.png";
-import { bootcamp, company, links, services } from "../data/site";
+import { company, links } from "../data/site";
 import RouteLink from "../components/RouteLink";
 import Seo from "../components/Seo";
 
 const proofPoints = [
   { value: "AI-Powered", label: "Learning Programmes" },
   { value: "2024", label: "Established in South Africa" },
-  { value: "6", label: "Bootcamp weeks" },
-  { value: "R720", label: "Current programme price" },
+  { value: "Live Online", label: "Interactive Learning" },
+  { value: "Africa-Wide", label: "Impact" },
 ];
 
 export default function Home() {
@@ -48,15 +48,13 @@ export default function Home() {
         ))}
       </section>
 
-      <section className="feature-banner">
-        <div>
-          <p className="eyebrow">Now enrolling</p>
-          <h2>{bootcamp.title}</h2>
-          <p>{bootcamp.dateRange} | {bootcamp.duration} | {bootcamp.delivery}</p>
-        </div>
-        <div className="banner-actions">
-          <a href={links.payment} target="_blank" rel="noreferrer" className="btn btn-primary">Pay with iKhokha</a>
-          <RouteLink to="/events" className="btn btn-secondary">Programme Details</RouteLink>
+      <section className="cta-band">
+        <p className="eyebrow">Our bootcamps</p>
+        <h2>Transform your skills with live, interactive programmes.</h2>
+        <p>Explore our current bootcamp offerings and register your interest directly on the platform.</p>
+        <div className="center-actions">
+          <RouteLink to="/events" className="btn btn-primary">View Bootcamps</RouteLink>
+          <a href={links.whatsapp} target="_blank" rel="noreferrer" className="btn btn-secondary">Questions?</a>
         </div>
       </section>
 
