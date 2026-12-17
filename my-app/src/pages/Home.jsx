@@ -30,12 +30,8 @@ export default function Home() {
             <RouteLink to="/about" className="btn btn-secondary">Learn More</RouteLink>
           </div>
         </div>
-        <div className="hero-media" aria-label="Ace Group visual identity">
-          <img src={heroImage} alt="Ace Group technology and learning visual" />
-          <div className="hero-media-caption">
-            <span>ACE</span>
-            <strong>Group of Companies</strong>
-          </div>
+        <div className="hero-media" aria-label="Ace the Academia visual identity">
+          <img src={heroImage} alt="Ace the Academia technology and learning visual" />
         </div>
       </section>
 
