@@ -175,6 +175,14 @@ strong {
   font-weight: 600;
 }
 
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
 .brand-copy {
   display: grid;
   gap: 0.1rem;
@@ -420,15 +428,7 @@ strong {
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: linear-gradient(135deg, rgba(208, 163, 66, 0.14), rgba(47, 166, 106, 0.08));
   box-shadow: var(--shadow);
-}
-
-.hero-media::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(var(--ink-rgb), 0.05), rgba(var(--ink-rgb), 0.72));
 }
 
 .hero-media img {

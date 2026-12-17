@@ -3,6 +3,7 @@ import { useLocation } from "react-router-dom";
 import { links } from "../data/site";
 import RouteLink from "./RouteLink";
 import ThemeToggle from "./ThemeToggle";
+import heroImage from "../assets/hero.png";
 
 const navItems = [
   { label: "Home", to: "/" },
@@ -38,7 +39,7 @@ export default function Nav({ theme, onToggleTheme }) {
   return (
     <header className={`site-header ${isScrolled || isOpen ? "is-solid" : ""}`}>
       <RouteLink to="/" className="brand" aria-label="Ace the Academia home">
-        <span className="brand-mark">AA</span>
+        <img src={heroImage} alt="Ace the Academia" className="brand-logo" />
         <span className="brand-copy">
           <strong>Ace the Academia</strong>
           <small>Education with AI & Technology</small>
