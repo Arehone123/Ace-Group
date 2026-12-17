@@ -28,11 +28,11 @@ export default function Footer() {
             <RouteLink to="/contact">Contact</RouteLink>
           </div>
           <div>
-            <h2>Programme</h2>
-            <a href={links.payment} target="_blank" rel="noreferrer">iKhokha payment</a>
-            <a href={links.whatsapp} target="_blank" rel="noreferrer">WhatsApp registration</a>
-            <a href={links.linkedin} target="_blank" rel="noreferrer">LinkedIn profile</a>
+            <h2>Connect</h2>
+            <a href={links.whatsapp} target="_blank" rel="noreferrer">WhatsApp</a>
+            <a href={links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
             <a href={`mailto:${links.email}`}>{links.email}</a>
+            <a href="tel:+27739298456">{links.phone}</a>
           </div>
           <div>
             <h2>Legal</h2>

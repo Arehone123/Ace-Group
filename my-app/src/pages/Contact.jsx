@@ -27,7 +27,7 @@ export default function Contact() {
           <article>
             <span>WhatsApp</span>
             <a href={links.whatsapp} target="_blank" rel="noreferrer">{links.phone}</a>
-            <p>Best for bootcamp registration questions and quick follow-up.</p>
+            <p>Best for quick questions and follow-up.</p>
           </article>
           <article>
             <span>LinkedIn</span>
