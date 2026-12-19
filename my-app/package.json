@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite-react-ssg build",
+    "build": "vite-react-ssg build && node scripts/generate-sitemap.mjs",
     "lint": "eslint .",
+    "check": "node scripts/check-site.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
