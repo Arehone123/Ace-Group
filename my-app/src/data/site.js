@@ -59,6 +59,18 @@ export const links = {
   acesoftwares: "https://acesoftwares.tech/",
 };
 
+// Bootcamp platform API settings (from Arehone's bootcamp platform integration).
+// src/lib/bootcampOrganizerClient.js reads the same VITE_BOOTCAMP_API_URL
+// variable. Registration itself happens on the platform, not on this site.
+export const bootcampOrganizerApi = {
+  // Vite exposes VITE_* variables on import.meta.env (process.env does not
+  // exist in the browser).
+  baseUrl: import.meta.env.VITE_BOOTCAMP_API_URL || "https://bootcamps.acetheacademia.org",
+  discoverEndpoint: "/api/v1/discover",
+  registerEndpoint: "/api/v1/discover/:slug/register",
+  healthEndpoint: "/health",
+};
+
 export const company = {
   name: "Ace the Academia",
   // [Registered legal name to be confirmed.] Until then the trading name is
