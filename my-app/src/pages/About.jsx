@@ -56,10 +56,10 @@ export default function About() {
 
       <section className="timeline-section">
         <div className="timeline-item">
-          <span>2024</span>
+          <span>2022</span>
           <div>
             <h3>Foundation</h3>
-            <p>Ace the Academia is established with a vision to advance education through Artificial Intelligence and Technology.</p>
+            <p>Ace the Academia is established in South Africa by founder Arehone Matodzi and co-founder Mayimunah Nagayi, with a vision to advance education through Artificial Intelligence and Technology.</p>
           </div>
         </div>
         <div className="timeline-item">

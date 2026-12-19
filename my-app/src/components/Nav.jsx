@@ -60,9 +60,6 @@ export default function Nav({ theme, onToggleTheme }) {
           <a href={links.linkedin} target="_blank" rel="noreferrer" className="nav-social">
             LinkedIn
           </a>
-          <a href={links.payment} target="_blank" rel="noreferrer" className="nav-payment">
-            Pay Now
-          </a>
         </nav>
 
         <div className="header-controls">

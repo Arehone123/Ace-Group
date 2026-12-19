@@ -1,6 +1,6 @@
 import { Head } from "vite-react-ssg";
+import { SITE_URL } from "../data/site";
 
-const SITE_URL = "https://acesoftwares.tech";
 const DEFAULT_IMAGE = `${SITE_URL}/og-image.png`;
 
 /**
@@ -24,7 +24,7 @@ export default function Seo({
       <link rel="canonical" href={url} />
 
       <meta property="og:type" content={type} />
-      <meta property="og:site_name" content="Ace Group" />
+      <meta property="og:site_name" content="Ace the Academia" />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />

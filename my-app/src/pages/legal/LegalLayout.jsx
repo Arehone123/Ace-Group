@@ -14,11 +14,11 @@ export default function LegalLayout({ page }) {
   return (
     <>
       <Seo
-        title={`${page.title} | Ace Group`}
-        description={`${page.title} for Ace Group of Companies and Ace the Academia. ${page.updated}.`}
+        title={`${page.title} | Ace the Academia`}
+        description={`${page.title} for Ace the Academia. ${page.updated}.`}
         path={page.path}
       />
-      <PageHeader eyebrow="Ace Group legal" title={page.title} lead={`${page.updated} | Ace Group of Companies and Ace the Academia | South Africa`} compact />
+      <PageHeader eyebrow="Ace the Academia legal" title={page.title} lead={`${page.updated} | Ace the Academia | South Africa`} compact />
 
       <nav className="legal-nav" aria-label="Legal pages">
         {legalNav.map((item) => (

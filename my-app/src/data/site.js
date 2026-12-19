@@ -1,13 +1,56 @@
-﻿export const links = {
-  linkedin: "https://www.linkedin.com/company/ace-the-academia/?viewAsMember=true",
-  whatsapp: "https://wa.me/27739298456",
-  whatsappNumber: "27739298456",
+﻿/** The one public address of this site. Used for canonical URLs, social
+ *  tags and structured data. Never point this at another domain. */
+export const SITE_URL = "https://acetheacademia.org";
+
+const WHATSAPP_NUMBER = "27739298456";
+
+/** Builds a wa.me link that opens WhatsApp with a pre-filled message. */
+export const whatsappLink = (message) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+/**
+ * Pre-filled WhatsApp messages, one per purpose. Bootcamp registration is NOT
+ * done over WhatsApp: it happens on the bootcamp platform (links.bootcamps).
+ */
+export const whatsappMessages = {
+  general: "Hi Ace the Academia, I'd like to make an enquiry.",
+  tutoring: [
+    "Hi Ace the Academia, I'd like to register for tutoring.",
+    "",
+    "Name:",
+    "Grade, or university and year of study:",
+    "Subject or module code:",
+    "Topic, test, exam or assignment:",
+    "One-on-one or group classes:",
+    "Weekdays or weekends:",
+  ].join("\n"),
+  organisation: [
+    "Hi Ace the Academia, I'm enquiring about training for a school or organisation.",
+    "",
+    "Name:",
+    "School or organisation:",
+    "What we're looking for:",
+    "Approximate number of learners or staff:",
+  ].join("\n"),
+  bootcampQuestion: "Hi Ace the Academia, I have a question about your bootcamps.",
+};
+
+export const links = {
+  linkedin: "https://www.linkedin.com/company/ace-the-academia/",
+  whatsapp: whatsappLink(whatsappMessages.general),
+  whatsappNumber: WHATSAPP_NUMBER,
+  // Bootcamp platform (Bootcamp-Organiser): listings, registration and
+  // certificate verification all live there.
+  bootcamps: "https://bootcamps.acetheacademia.org",
+  verifyCertificate: "https://bootcamps.acetheacademia.org/verify",
   email: "info@acetheacademia.org",
   phone: "073 929 8456",
 };
 
 export const bootcampOrganizerApi = {
-  baseUrl: process.env.REACT_APP_BOOTCAMP_API_URL || "http://localhost:4010",
+  // Vite exposes VITE_* variables on import.meta.env (process.env does not
+  // exist in the browser).
+  baseUrl: import.meta.env.VITE_BOOTCAMP_API_URL || "https://bootcamps.acetheacademia.org",
   discoverEndpoint: "/api/v1/discover",
   registerEndpoint: "/api/v1/discover/:slug/register",
   healthEndpoint: "/health",
@@ -18,7 +61,7 @@ export const company = {
   legalName: "Ace the Academia",
   academy: "Ace the Academia",
   location: "South Africa",
-  established: "2024",
+  established: "2022",
   tagline: "Advancing education with Artificial Intelligence and Technology.",
 };
 

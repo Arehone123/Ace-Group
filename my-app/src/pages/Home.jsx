@@ -5,7 +5,7 @@ import Seo from "../components/Seo";
 
 const proofPoints = [
   { value: "AI-Powered", label: "Learning Programmes" },
-  { value: "2024", label: "Established in South Africa" },
+  { value: "2022", label: "Established in South Africa" },
   { value: "Live Online", label: "Interactive Learning" },
   { value: "Africa-Wide", label: "Impact" },
 ];
@@ -35,7 +35,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="stats-strip" aria-label="Ace Group highlights">
+      <section className="stats-strip" aria-label="Ace the Academia highlights">
         {proofPoints.map((item) => (
           <div key={item.label}>
             <strong>{item.value}</strong>
@@ -102,7 +102,7 @@ export default function Home() {
         <h2>Follow Ace the Academia and stay close to the work.</h2>
         <div className="center-actions">
           <a href={links.linkedin} target="_blank" rel="noreferrer" className="btn btn-primary">Open LinkedIn</a>
-          <RouteLink to="/contact" className="btn btn-secondary">Contact Ace Group</RouteLink>
+          <RouteLink to="/contact" className="btn btn-secondary">Contact Us</RouteLink>
         </div>
       </section>
     </>

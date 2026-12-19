@@ -35,9 +35,9 @@ export default function Contact() {
             <p>Follow the company profile and connect with public updates.</p>
           </article>
           <article>
-            <span>Payment</span>
-            <a href={links.payment} target="_blank" rel="noreferrer">iKhokha secure payment</a>
-            <p>Use this link for the current bootcamp payment flow.</p>
+            <span>Bootcamps</span>
+            <a href={links.bootcamps} target="_blank" rel="noreferrer">Bootcamp platform</a>
+            <p>Bootcamp dates, registration and certificate verification.</p>
           </article>
         </div>
 

@@ -254,7 +254,7 @@ export default function Tutoring() {
           <a href={registerWhatsapp} target="_blank" rel="noreferrer" className="btn btn-primary">
             Register on WhatsApp
           </a>
-          <RouteLink to="/contact" className="btn btn-secondary">Contact Ace Group</RouteLink>
+          <RouteLink to="/contact" className="btn btn-secondary">Contact Us</RouteLink>
         </div>
       </section>
     </>

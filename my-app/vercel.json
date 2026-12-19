@@ -1,5 +1,13 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/divisions", "destination": "/", "permanent": true },
+    { "source": "/divisions/education", "destination": "/", "permanent": true },
+    { "source": "/divisions/educational-technology", "destination": "/", "permanent": true },
+    { "source": "/divisions/software-development", "destination": "https://acesoftwares.tech/", "permanent": true },
+    { "source": "/divisions/ai-automation", "destination": "https://acesoftwares.tech/", "permanent": true },
+    { "source": "/divisions/ehailing-transportation", "destination": "/", "permanent": true }
+  ]
 }

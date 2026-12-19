@@ -4,6 +4,7 @@ import Contact from "./pages/Contact";
 import Events from "./pages/Events";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
+import Register from "./pages/Register";
 import Tutoring from "./pages/Tutoring";
 import DeliveryTimeline from "./pages/legal/DeliveryTimeline";
 import PrivacyPolicy from "./pages/legal/PrivacyPolicy";
@@ -20,6 +21,7 @@ export const routes = [
       { path: "tutoring", element: <Tutoring /> },
       { path: "events", element: <Events /> },
       { path: "contact", element: <Contact /> },
+      { path: "register", element: <Register /> },
       { path: "privacy-policy", element: <PrivacyPolicy /> },
       { path: "terms-of-service", element: <TermsOfService /> },
       { path: "refund-policy", element: <RefundPolicy /> },

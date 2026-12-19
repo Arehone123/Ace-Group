@@ -2,7 +2,7 @@
   privacy: {
     title: "Privacy Policy",
     path: "/privacy-policy",
-    updated: "Last updated: 3 July 2026",
+    updated: "Last updated: 19 December 2026",
     sections: [
       {
         title: "1. Introduction",
@@ -46,7 +46,7 @@
   terms: {
     title: "Terms of Service",
     path: "/terms-of-service",
-    updated: "Last updated: 3 July 2026",
+    updated: "Last updated: 19 December 2026",
     sections: [
       {
         title: "1. Acceptance of Terms",
@@ -62,7 +62,7 @@
       },
       {
         title: "4. Payment Terms",
-        paragraphs: ["Prices are quoted in South African Rand. The AI n8n Automation Bootcamp is currently priced at R720 once-off. Payment is completed through the payment link or another approved payment method supplied by us.", "Access to programme links, resources and support is granted only after payment has been confirmed."]
+        paragraphs: ["Prices are quoted in South African Rand. The fee for each programme intake is shown when registration for that intake opens. Payment is completed through the payment link or another approved payment method supplied by us.", "Access to programme links, resources and support is granted only after payment has been confirmed."]
       },
       {
         title: "5. Intellectual Property",
@@ -93,7 +93,7 @@
   refund: {
     title: "Refund Policy",
     path: "/refund-policy",
-    updated: "Last updated: 3 July 2026",
+    updated: "Last updated: 19 December 2026",
     sections: [
       {
         title: "1. Overview",
@@ -121,7 +121,7 @@
       },
       {
         title: "7. How to Request a Refund",
-        paragraphs: ["Email aceacademia2022@gmail.com or WhatsApp 073 929 8456 with your full name, registration details and reason for cancellation. Approved refunds are processed to the original payment method where possible."]
+        paragraphs: ["Email info@acetheacademia.org or WhatsApp 073 929 8456 with your full name, registration details and reason for cancellation. Approved refunds are processed to the original payment method where possible."]
       },
       {
         title: "8. Exceptional Circumstances",
@@ -132,7 +132,7 @@
   delivery: {
     title: "Delivery Timeline",
     path: "/delivery-timeline",
-    updated: "Last updated: 3 July 2026",
+    updated: "Last updated: 19 December 2026",
     sections: [
       {
         title: "1. What We Deliver",
@@ -148,7 +148,7 @@
       },
       {
         title: "4. Programme Delivery",
-        paragraphs: ["The AI n8n Automation Bootcamp is scheduled to start on 29 August 2026. It is delivered live online over 6 weeks, with recordings and resources shared according to the programme schedule."]
+        paragraphs: ["The AI n8n Automation Bootcamp is delivered live online over 6 weeks, with recordings and resources shared according to the programme schedule. Start dates are confirmed when registration for an intake opens."]
       },
       {
         title: "5. Completion",
@@ -156,7 +156,7 @@
       },
       {
         title: "6. Timeline Summary",
-        list: ["Payment received: confirmation within 24 to 48 hours", "7 days before start: programme access details shared", "From 29 August 2026: live programme delivery over 6 weeks", "Within 5 business days after completion: digital certificate issued"]
+        list: ["Payment received: confirmation within 24 to 48 hours", "7 days before start: programme access details shared", "From the confirmed start date: live programme delivery over 6 weeks", "Within 5 business days after completion: digital certificate issued"]
       },
       {
         title: "7. Delays and Disruptions",
@@ -164,7 +164,7 @@
       },
       {
         title: "8. Contact",
-        paragraphs: ["For delivery queries, contact aceacademia2022@gmail.com or WhatsApp 073 929 8456."]
+        paragraphs: ["For delivery queries, contact info@acetheacademia.org or WhatsApp 073 929 8456."]
       }
     ]
   }

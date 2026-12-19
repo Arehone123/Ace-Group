@@ -2,7 +2,7 @@ import { useState } from "react";
 import { links } from "../data/site";
 
 const DEFAULT_MESSAGE =
-  "Hi Ace Group, I'd like to make an enquiry. Could you tell me more about how you can help?";
+  "Hi Ace the Academia, I'd like to make an enquiry. Could you tell me more about how you can help?";
 
 function buildWhatsappUrl(text) {
   return `https://wa.me/${links.whatsappNumber}?text=${encodeURIComponent(text)}`;
@@ -24,7 +24,7 @@ export default function ContactForm({
   if (!trimmedName && !trimmedNote) {
     composedMessage = defaultMessage;
   } else {
-    const intro = trimmedName ? `Hi Ace Group, my name is ${trimmedName}.` : "Hi Ace Group.";
+    const intro = trimmedName ? `Hi Ace the Academia, my name is ${trimmedName}.` : "Hi Ace the Academia.";
     const body = trimmedNote ? ` ${trimmedNote}` : " I'd like to make an enquiry.";
     composedMessage = `${intro}${body}`;
   }
