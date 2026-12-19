@@ -19,7 +19,7 @@ export default function SiteHeader({ dark = false }) {
   return (
     <header className={`site-header${dark ? " is-dark" : ""}`}>
       <div className="container">
-        <RouteLink to="/" className="brand" aria-label="Ace the Academia, home">
+        <RouteLink to="/" className="brand">
           <img src="/brand/ace-emblem-96.png" alt="" width="48" height="48" />
           <span className="brand-name">
             <strong>Ace the Academia</strong>

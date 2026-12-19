@@ -79,7 +79,7 @@ export default function UpcomingBootcamps({ limit = 4, showPrice = false }) {
                 href={links.bootcamps}
                 target="_blank"
                 rel="noreferrer"
-                aria-label={`${b.title}: details and registration on the bootcamp platform`}
+                aria-label={`Details & registration: ${b.title}, on the bootcamp platform`}
               >
                 Details &amp; registration
               </a>
