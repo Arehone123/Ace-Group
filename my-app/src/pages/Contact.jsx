@@ -1,48 +1,57 @@
-﻿import ContactForm from "../components/ContactForm";
-import PageHeader from "../components/PageHeader";
+import PageIntro from "../components/PageIntro";
+import RouteLink from "../components/RouteLink";
 import Seo from "../components/Seo";
+import WhatsAppForm from "../components/WhatsAppForm";
 import { links } from "../data/site";
+
+const methods = [
+  { label: "WhatsApp", value: links.phone, href: links.whatsapp, external: true, text: "Fastest for tutoring, quick questions and follow-ups." },
+  { label: "Email", value: links.email, href: `mailto:${links.email}`, text: "Best for proposals, documents and formal enquiries." },
+  { label: "Bootcamps", value: "Bootcamp platform", href: links.bootcamps, external: true, text: "Bootcamp dates, registration and certificate verification." },
+  { label: "LinkedIn", value: "Ace the Academia", href: links.linkedin, external: true, text: "Company news and updates." },
+];
 
 export default function Contact() {
   return (
     <>
       <Seo
         title="Contact Ace the Academia"
-        description="Get in touch with Ace the Academia for programme support, partnerships, learning enquiries and more. Reach us on WhatsApp or email."
+        description="Contact Ace the Academia on WhatsApp or by email about tutoring, bootcamps, training for schools and organisations, or anything else."
         path="/contact"
       />
-      <PageHeader
+
+      <PageIntro
         eyebrow="Contact"
         title="Let's start a conversation."
-        lead="Reach out for bootcamp enquiries, partnerships, learning support or any questions about Ace the Academia."
+        lead="Questions about tutoring, bootcamps, training for your school or organisation, or anything else: we reply on WhatsApp and by email."
       />
 
-      <section className="contact-page-grid">
-        <div className="contact-methods">
-          <article>
-            <span>Email</span>
-            <a href={`mailto:${links.email}`}>{links.email}</a>
-            <p>Best for proposals, documents and formal programme queries.</p>
-          </article>
-          <article>
-            <span>WhatsApp</span>
-            <a href={links.whatsapp} target="_blank" rel="noreferrer">{links.phone}</a>
-            <p>Best for quick questions and follow-up.</p>
-          </article>
-          <article>
-            <span>LinkedIn</span>
-            <a href={links.linkedin} target="_blank" rel="noreferrer">Ace the Academia</a>
-            <p>Follow the company profile and connect with public updates.</p>
-          </article>
-          <article>
-            <span>Bootcamps</span>
-            <a href={links.bootcamps} target="_blank" rel="noreferrer">Bootcamp platform</a>
-            <p>Bootcamp dates, registration and certificate verification.</p>
-          </article>
+      <section className="section section--cream">
+        <div className="container grid align-start">
+          <dl className="col-6 contact-list">
+            {methods.map((m) => (
+              <div key={m.label}>
+                <dt className="eyebrow">{m.label}</dt>
+                <dd>
+                  <a href={m.href} {...(m.external ? { target: "_blank", rel: "noreferrer" } : {})}>{m.value}</a>
+                  <p className="small muted">{m.text}</p>
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <div className="col-5 start-8 panel stack">
+            <h2 style={{ fontSize: "1.6rem" }}>Send us a WhatsApp message</h2>
+            <WhatsAppForm />
+          </div>
         </div>
+      </section>
 
-        <div className="contact-slab inline-form">
-          <ContactForm />
+      <section className="section--tight">
+        <div className="container">
+          <p className="muted">
+            Ready to sign up? Go to <RouteLink to="/register">Register</RouteLink>. For business automation or software,
+            contact our sister company, <a href={links.acesoftwares} target="_blank" rel="noreferrer">AceSoftwares</a>.
+          </p>
         </div>
       </section>
     </>

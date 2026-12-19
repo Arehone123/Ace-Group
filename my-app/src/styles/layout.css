@@ -1,0 +1,123 @@
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: var(--section-y);
+}
+
+.section--tight {
+  padding-block: clamp(40px, 6vw, 64px);
+}
+
+.section--cream {
+  background: var(--cream);
+  border-block: 1px solid var(--rule);
+}
+
+.section--rule-top {
+  border-top: 1px solid var(--rule);
+}
+
+/* Dark "poster" surfaces: bootcamps, events, footer, pull quotes */
+.is-dark {
+  background: var(--black);
+  color: var(--on-dark);
+}
+
+.is-dark a {
+  color: var(--gold-on-dark);
+}
+
+.is-dark a:hover {
+  color: var(--on-dark);
+}
+
+/* 12-column grid; every column spans the full width below 900px */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+  row-gap: 32px;
+}
+
+.grid > * {
+  min-width: 0;
+}
+
+/* Columns set only the span (grid-column-end), so a .start-N class can set
+   the starting line without collapsing the span. */
+.col-2 { grid-column-end: span 2; }
+.col-3 { grid-column-end: span 3; }
+.col-4 { grid-column-end: span 4; }
+.col-5 { grid-column-end: span 5; }
+.col-6 { grid-column-end: span 6; }
+.col-7 { grid-column-end: span 7; }
+.col-8 { grid-column-end: span 8; }
+.col-9 { grid-column-end: span 9; }
+.col-12 { grid-column: 1 / -1; }
+.start-5 { grid-column-start: 5; }
+.start-6 { grid-column-start: 6; }
+.start-7 { grid-column-start: 7; }
+.start-8 { grid-column-start: 8; }
+.start-9 { grid-column-start: 9; }
+.start-10 { grid-column-start: 10; }
+.align-start { align-items: start; }
+.align-center { align-items: center; }
+.align-end { align-items: end; }
+
+@media (max-width: 900px) {
+  .grid > [class*="col-"] {
+    grid-column: 1 / -1;
+  }
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--stack-gap, 20px);
+}
+
+.stack--tight {
+  --stack-gap: 12px;
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 32px;
+  margin-bottom: 28px;
+}
+
+.section-head p {
+  max-width: 560px;
+  color: var(--ink-soft);
+}
+
+.is-dark .section-head p {
+  color: var(--on-dark-soft);
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 1000px) {
+  .cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .cols {
+    grid-template-columns: 1fr;
+  }
+}
+

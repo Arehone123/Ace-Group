@@ -1,28 +1,21 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
-import Footer from "./components/Footer";
-import Nav from "./components/Nav";
-import { getPreferredTheme, persistTheme } from "./theme";
-import "./styles.css";
+import SiteFooter from "./components/SiteFooter";
+import SiteHeader from "./components/SiteHeader";
+import StickyActions from "./components/StickyActions";
+
+// Pages with the dark "poster" header (bootcamps and events).
+const DARK_HEADER = ["/events"];
 
 export default function Layout() {
   const location = useLocation();
-  const [theme, setTheme] = useState(getPreferredTheme);
-
-  useEffect(() => {
-    document.documentElement.setAttribute("data-theme", theme);
-    persistTheme(theme);
-  }, [theme]);
-
-  const toggleTheme = () =>
-    setTheme((current) => (current === "light" ? "dark" : "light"));
 
   // Scroll to top (or to a hash target) on every route change.
   useEffect(() => {
     if (location.hash) {
       const target = document.getElementById(location.hash.slice(1));
       if (target) {
-        target.scrollIntoView({ behavior: "smooth" });
+        target.scrollIntoView();
         return;
       }
     }
@@ -31,11 +24,13 @@ export default function Layout() {
 
   return (
     <>
-      <Nav theme={theme} onToggleTheme={toggleTheme} />
-      <main className="page-shell" key={location.pathname}>
+      <a className="skip-link" href="#main">Skip to content</a>
+      <SiteHeader dark={DARK_HEADER.includes(location.pathname)} />
+      <main id="main" tabIndex="-1">
         <Outlet />
       </main>
-      <Footer />
+      <SiteFooter />
+      <StickyActions />
     </>
   );
 }

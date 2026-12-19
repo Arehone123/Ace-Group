@@ -1,4 +1,4 @@
-import PageHeader from "../components/PageHeader";
+import PageIntro from "../components/PageIntro";
 import RouteLink from "../components/RouteLink";
 import Seo from "../components/Seo";
 import { links, whatsappLink, whatsappMessages } from "../data/site";
@@ -47,41 +47,41 @@ export default function Register() {
         description="Register for tutoring on WhatsApp, register for a bootcamp on our bootcamp platform, or send an enquiry about training for your school or organisation."
         path="/register"
       />
-      <PageHeader
+      <PageIntro
         eyebrow="Register"
         title="What would you like to register for?"
         lead="Tutoring and enquiries open WhatsApp with a message ready to complete and send. Bootcamp registration happens on our bootcamp platform."
       />
 
-      <section className="section-block">
-        <div className="value-grid three-col">
-          {choices.map((choice) => (
-            <article className="value-card register-choice" key={choice.key}>
-              <p className="eyebrow">{choice.eyebrow}</p>
-              <h3>{choice.title}</h3>
-              <p>{choice.text}</p>
-              <p className="register-choice-hint">{choice.hint}</p>
-              <a href={choice.action.href} target="_blank" rel="noreferrer" className="btn btn-primary">
-                {choice.action.label}
-              </a>
-              {choice.more.external ? (
-                <a href={choice.more.to} target="_blank" rel="noreferrer" className="text-link">
-                  {choice.more.label}
+      <section className="section section--cream">
+        <div className="container stack">
+          <div className="choices">
+            {choices.map((choice) => (
+              <article className="choice register-choice" key={choice.key}>
+                <p className="eyebrow">{choice.eyebrow}</p>
+                <h2>{choice.title}</h2>
+                <p>{choice.text}</p>
+                <p className="small muted">{choice.hint}</p>
+                <a href={choice.action.href} target="_blank" rel="noreferrer" className="btn btn--primary">
+                  {choice.action.label}
                 </a>
-              ) : (
-                <RouteLink to={choice.more.to} className="text-link">
-                  {choice.more.label}
-                </RouteLink>
-              )}
-            </article>
-          ))}
-        </div>
+                {choice.more.external ? (
+                  <a href={choice.more.to} target="_blank" rel="noreferrer" className="text-link">
+                    {choice.more.label}
+                  </a>
+                ) : (
+                  <RouteLink to={choice.more.to} className="text-link">
+                    {choice.more.label}
+                  </RouteLink>
+                )}
+              </article>
+            ))}
+          </div>
 
-        <div className="register-choice-note">
-          <p>
-            This page does not store your details. WhatsApp only sends a message when you press send.
-            Prefer email? Write to <a href={`mailto:${links.email}`}>{links.email}</a>.
-            Read our <RouteLink to="/privacy-policy">privacy policy</RouteLink>.
+          <p className="small muted">
+            This page does not store your details. WhatsApp only sends a message when you press send. Prefer email?
+            Write to <a href={`mailto:${links.email}`}>{links.email}</a>. Read our{" "}
+            <RouteLink to="/privacy-policy">privacy policy</RouteLink>.
           </p>
         </div>
       </section>

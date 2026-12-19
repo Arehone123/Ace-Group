@@ -1,6 +1,6 @@
 # Ace the Academia
 
-> Ace the Academia is a South African education and educational technology company, established in 2022. It offers online tutoring for high school and university students, practical technology bootcamps (AI, n8n automation and programming), and educational workshops. Bootcamp listings, registration and certificate verification are on its bootcamp platform. Prices are in South African rand.
+> Ace the Academia is a South African education and educational technology company, established in 2022. It offers online tutoring for high school and university students, practical technology bootcamps (AI, n8n automation and programming), workshops and training for schools and organisations, and is developing educational technology. Bootcamp listings, registration and certificate verification are on its bootcamp platform. Prices are in South African rand.
 
 ## About
 
@@ -21,6 +21,14 @@
 - [Verify a certificate](https://bootcamps.acetheacademia.org/verify): Check a certificate issued by Ace the Academia.
 - [Bootcamps overview](https://acetheacademia.org/events): How the bootcamps work, with links to the platform.
 
+## Educational technology
+
+- [Educational technology](https://acetheacademia.org/edtech): Digital learning tools for practice, feedback and progress, in development. Schools, educators and testers can register interest on WhatsApp.
+
+## Schools and organisations
+
+- [For organisations](https://acetheacademia.org/for-organisations): Workshops for learners, practical technology training for staff, and partnerships with schools, universities and organisations. Enquiries on WhatsApp or by email.
+
 ## Registration
 
 - [Register](https://acetheacademia.org/register): Choose tutoring (WhatsApp), bootcamps (bootcamp platform), or a school, organisation or general enquiry (WhatsApp).
@@ -34,6 +42,8 @@
 - [Home](https://acetheacademia.org/)
 - [About](https://acetheacademia.org/about)
 - [Tutoring](https://acetheacademia.org/tutoring)
-- [Bootcamps](https://acetheacademia.org/events)
+- [Bootcamps & Events](https://acetheacademia.org/events)
+- [Educational technology](https://acetheacademia.org/edtech)
+- [For organisations](https://acetheacademia.org/for-organisations)
 - [Register](https://acetheacademia.org/register)
 - [Contact](https://acetheacademia.org/contact)

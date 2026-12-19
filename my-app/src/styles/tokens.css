@@ -1,0 +1,81 @@
+/* Design tokens: Ace the Academia (combined direction, December 2026).
+   Ivory/cream academic pages, warm-black poster pages for bootcamps and
+   events, the logo's gold as accent. Contrast ratios are noted against the
+   background they are meant for (WCAG AA needs 4.5:1 for body text). */
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/fraunces-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/fraunces-latin-wght-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/outfit-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+}
+
+:root {
+  /* Academic (light) */
+  --ivory: #faf6ec;
+  --cream: #f2ebdb;
+  --rule: #d9cfb8;
+  --ink: #0e0e10;          /* existing brand near-black; 17.9:1 on ivory */
+  --ink-soft: #4a4639;     /* 8.7:1 on ivory */
+  --muted: #6b6555;        /* 5.4:1 on ivory, 4.9:1 on cream */
+  --gold: #c9a246;         /* logo gold: accents only on light (2.2:1) */
+  --gold-deep: #7a5912;    /* gold text on light: 6.0:1 */
+  --blue: #1f3f7a;         /* links, "in development": 9.5:1 */
+  --green: #2f6b45;        /* "taking students": 5.9:1 */
+
+  /* Poster (dark) */
+  --black: #1a0c0c;        /* the logo's own background */
+  --black-2: #2a1c1a;
+  --black-rule: #4a3a30;
+  --on-dark: #f2ebdb;      /* 16:1 */
+  --on-dark-soft: #cfc5b0; /* 11.1:1 */
+  --on-dark-muted: #b8ad98;/* 8.6:1 */
+  --gold-on-dark: #c9a246; /* 7.9:1 */
+  --green-on-dark: #7fc79a;/* 9.6:1 */
+
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --container: 1240px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --section-y: clamp(56px, 8vw, 96px);
+  --radius: 4px;
+  --tap: 44px;
+}
