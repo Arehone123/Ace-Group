@@ -1,7 +1,7 @@
 // Client for Bootcamp Organiser API
 // API documentation: GET /api/v1 returns full route table
 
-const BASE_URL = import.meta.env.VITE_BOOTCAMP_API_URL || "http://localhost:4010";
+const BASE_URL = import.meta.env.VITE_BOOTCAMP_API_URL || "https://bootcamps.acetheacademia.org";
 
 // Cache bootcamps for 1 hour
 let cachedBootcamps = null;
@@ -38,7 +38,9 @@ export async function fetchBootcamps(filters = {}) {
     }
 
     const data = await response.json();
-    cachedBootcamps = data.bootcamps || [];
+    // The platform returns { items, total, limit, offset }; older docs said
+    // { bootcamps }. Accept either.
+    cachedBootcamps = Array.isArray(data.items) ? data.items : Array.isArray(data.bootcamps) ? data.bootcamps : [];
     cacheTime = Date.now();
     return cachedBootcamps;
   } catch (error) {

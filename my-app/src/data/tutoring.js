@@ -88,7 +88,7 @@ export const tutoring = {
     "Whether you want one-on-one support, a group class or a bootcamp",
   ],
 
-  team: "Our current tutoring team includes Mayimunah Nagayi and Arehone. Additional tutors are added only after their subjects, experience and availability have been confirmed.",
+  team: "Our current tutoring team includes Mayimunah Nagayi and Arehone Matodzi. Additional tutors are added only after their subjects, experience and availability have been confirmed.",
 };
 
 // Pricing — per student, per month. Flexible and negotiable.
@@ -118,8 +118,8 @@ export const tutors = [
     name: "Mayimunah Nagayi",
     photo: "/tutors/mayimunah.jpg",
     role: "Co-founder & Tutor",
-    qualification: "MSc Computer Science candidate · BSc Computer Science (Summa Cum Laude), UWC",
-    highlight: "UWC 2024 Institution Top Graduate Achiever and 4× Dean's Merit Awardee. Graduate Research Assistant, with 2 years' experience as a Graduate Lecturing Assistant.",
+    qualification: "MSc Computer Science (thesis submitted, awaiting examination) · BSc Computer Science (Summa Cum Laude), UWC",
+    highlight: "UWC 2024 Institution Top Graduate Achiever and 4× Dean's Merit Awardee. Graduate Research Assistant, with two years of previous experience as a Graduate Lecturing Assistant.",
     subjects: "Maths · Maths Literacy · Physical Sciences · Computer Science · Statistics · AI & Automation",
   },
   {

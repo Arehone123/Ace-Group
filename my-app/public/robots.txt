@@ -1,9 +1,9 @@
-# robots.txt for acesoftwares.tech
+# robots.txt for acetheacademia.org
 # Allow all standard search engines
 User-agent: *
 Allow: /
 
-# Explicitly welcome AI crawlers so Ace Group can be cited and indexed by AI tools
+# Explicitly welcome AI crawlers so Ace the Academia can be cited and indexed by AI tools
 User-agent: GPTBot
 Allow: /
 
@@ -34,4 +34,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://acesoftwares.tech/sitemap.xml
+Sitemap: https://acetheacademia.org/sitemap.xml

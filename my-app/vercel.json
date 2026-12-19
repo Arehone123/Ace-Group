@@ -1,5 +1,22 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/divisions", "destination": "/", "permanent": true },
+    { "source": "/divisions/education", "destination": "/tutoring", "permanent": true },
+    { "source": "/divisions/educational-technology", "destination": "/edtech", "permanent": true },
+    { "source": "/divisions/software-development", "destination": "https://acesoftwares.tech/", "permanent": true },
+    { "source": "/divisions/ai-automation", "destination": "https://acesoftwares.tech/", "permanent": true },
+    { "source": "/divisions/ehailing-transportation", "destination": "/", "permanent": true },
+    { "source": "/bootcamps", "destination": "/events", "permanent": true },
+    { "source": "/programmes", "destination": "/events", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "preview.acetheacademia.org" }],
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    }
+  ]
 }

@@ -1,47 +1,45 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-ZA">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0e0e10" />
+    <meta name="theme-color" content="#faf6ec" />
+    <link rel="preload" href="/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Per-page title, description, canonical and Open Graph tags are injected
          by the Seo component (react-helmet-async) at build time. -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
+        "@type": "EducationalOrganization",
         "name": "Ace the Academia",
-        "alternateName": ["Ace the Academia"],
         "url": "https://acetheacademia.org/",
-        "logo": "https://acetheacademia.org/favicon.svg",
+        "logo": "https://acetheacademia.org/brand/ace-emblem-512.png",
         "image": "https://acetheacademia.org/og-image.png",
-        "foundingDate": "2024",
+        "foundingDate": "2022",
+        "founder": [
+          { "@type": "Person", "name": "Arehone Matodzi", "jobTitle": "Founder & Lead Tutor" },
+          { "@type": "Person", "name": "Mayimunah Nagayi", "jobTitle": "Co-founder & Tutor" }
+        ],
         "email": "info@acetheacademia.org",
-        "description": "Ace the Academia: transformative education programmes and AI-powered learning solutions in South Africa.",
+        "telephone": "+27739298456",
+        "description": "Ace the Academia is a South African education and educational technology company offering online tutoring, practical technology bootcamps and workshops.",
         "address": { "@type": "PostalAddress", "addressCountry": "ZA" },
         "areaServed": { "@type": "Country", "name": "South Africa" },
         "sameAs": ["https://www.linkedin.com/company/ace-the-academia/"],
         "knowsAbout": [
           "Education",
-          "Software Development",
-          "AI and Automation Engineering",
-          "eHailing and Transportation",
+          "Tutoring",
+          "Mathematics",
+          "Physical Sciences",
+          "Computer Science",
+          "Statistics",
+          "AI and automation training",
           "Educational Technology"
         ]
       }
-    </script>
-    <script>
-      (function () {
-        try {
-          var stored = localStorage.getItem("ace-theme");
-          var theme = stored === "light" || stored === "dark"
-            ? stored
-            : (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
-          document.documentElement.setAttribute("data-theme", theme);
-        } catch (e) {}
-      })();
     </script>
   </head>
   <body>

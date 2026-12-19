@@ -1,13 +1,71 @@
-﻿export const links = {
-  linkedin: "https://www.linkedin.com/company/ace-the-academia/?viewAsMember=true",
-  whatsapp: "https://wa.me/27739298456",
-  whatsappNumber: "27739298456",
-  email: "info@acetheacademia.org",
-  phone: "073 929 8456",
+﻿/** The one public address of this site. Used for canonical URLs, social
+ *  tags, structured data, sitemap.xml, robots.txt and llms.txt.
+ *  Never point this at another domain. */
+export const SITE_URL = "https://acetheacademia.org";
+
+const WHATSAPP_NUMBER = "27739298456";
+
+/** Builds a wa.me link that opens WhatsApp with a pre-filled message. */
+export const whatsappLink = (message) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+/**
+ * Pre-filled WhatsApp messages, one per purpose. Bootcamp registration is NOT
+ * done over WhatsApp: it happens on the bootcamp platform (links.bootcamps).
+ */
+export const whatsappMessages = {
+  general: "Hi Ace the Academia, I'd like to make an enquiry.",
+  tutoring: [
+    "Hi Ace the Academia, I'd like to register for tutoring.",
+    "",
+    "Name:",
+    "Grade, or university and year of study:",
+    "Subject or module code:",
+    "Topic, test, exam or assignment:",
+    "One-on-one or group classes:",
+    "Weekdays or weekends:",
+  ].join("\n"),
+  organisation: [
+    "Hi Ace the Academia, I'm enquiring about training for a school or organisation.",
+    "",
+    "Name:",
+    "School or organisation:",
+    "What we're looking for:",
+    "Approximate number of learners or staff:",
+  ].join("\n"),
+  bootcampQuestion: "Hi Ace the Academia, I have a question about your bootcamps.",
+  edtech: [
+    "Hi Ace the Academia, I'm interested in your educational technology work.",
+    "",
+    "Name:",
+    "School, organisation or role:",
+    "What I'd like to know or try:",
+  ].join("\n"),
 };
 
+export const links = {
+  linkedin: "https://www.linkedin.com/company/ace-the-academia/",
+  whatsapp: whatsappLink(whatsappMessages.general),
+  whatsappNumber: WHATSAPP_NUMBER,
+  email: "info@acetheacademia.org",
+  phone: "073 929 8456",
+  phoneHref: "tel:+27739298456",
+  // Bootcamp platform (Bootcamp-Organiser): listings, registration and
+  // certificate verification all live there. It is the only place where
+  // people register for bootcamps.
+  bootcamps: "https://bootcamps.acetheacademia.org",
+  verifyCertificate: "https://bootcamps.acetheacademia.org/verify",
+  // Sister company for business automation and software (referral only).
+  acesoftwares: "https://acesoftwares.tech/",
+};
+
+// Bootcamp platform API settings (from Arehone's bootcamp platform integration).
+// src/lib/bootcampOrganizerClient.js reads the same VITE_BOOTCAMP_API_URL
+// variable. Registration itself happens on the platform, not on this site.
 export const bootcampOrganizerApi = {
-  baseUrl: process.env.REACT_APP_BOOTCAMP_API_URL || "http://localhost:4010",
+  // Vite exposes VITE_* variables on import.meta.env (process.env does not
+  // exist in the browser).
+  baseUrl: import.meta.env.VITE_BOOTCAMP_API_URL || "https://bootcamps.acetheacademia.org",
   discoverEndpoint: "/api/v1/discover",
   registerEndpoint: "/api/v1/discover/:slug/register",
   healthEndpoint: "/health",
@@ -15,78 +73,63 @@ export const bootcampOrganizerApi = {
 
 export const company = {
   name: "Ace the Academia",
+  // [Registered legal name to be confirmed.] Until then the trading name is
+  // used, never "Ace Group of Companies".
   legalName: "Ace the Academia",
-  academy: "Ace the Academia",
   location: "South Africa",
-  established: "2024",
+  established: "2022",
   tagline: "Advancing education with Artificial Intelligence and Technology.",
 };
 
-// Services array kept for backwards compatibility with routing
-export const services = [
-  {
-    slug: "education",
-    number: "01",
-    shortCode: "ED",
-    name: "Academy",
-    summary: "Transformative learning programmes powered by AI and Technology.",
-    tagline: ["Transforming", "Learning", "Across Africa"],
-    intro: "We partner with learners, schools, universities and organisations to make high-quality education more accessible, practical and measurable through Artificial Intelligence and Technology.",
-    overview: [
-      "Ace the Academia is built on the belief that access to quality learning should be practical, contextual and empowering.",
-      "We harness Artificial Intelligence and Technology to support every stage of the learning journey, from foundational academic support to professional certification and corporate training.",
-      "Our work combines curriculum design, AI-powered facilitation and learner support so programmes are not only well presented, but useful in real life."
-    ],
-    pillars: [
-      { title: "AI-Enhanced Learning", text: "Intelligent systems that adapt to learner needs and pace." },
-      { title: "Technology Integration", text: "Digital tools that make education accessible, engaging and measurable." },
-      { title: "Community Impact", text: "Education work designed to uplift learners and the communities around them." }
-    ],
-    offerings: [
-      "K-12 academic support",
-      "Professional certification",
-      "AI-powered training programmes",
-      "Curriculum consulting",
-      "Tech-enabled learning",
-      "Assessment solutions"
-    ],
-    stats: ["5+ programme types", "South African reach", "AI-powered"],
-    quote: "Education is the infrastructure behind every future we want to build."
-  }
+/** Main menu, in order. */
+export const navigation = [
+  { label: "Tutoring", to: "/tutoring" },
+  { label: "Bootcamps & Events", to: "/events" },
+  { label: "EdTech", to: "/edtech" },
+  { label: "For Organisations", to: "/for-organisations" },
+  { label: "About", to: "/about" },
+  { label: "Contact", to: "/contact" },
 ];
 
-export const bootcamp = {
-  title: "AI n8n Automation Bootcamp",
-  host: "Ace the Academia",
-  price: "R720",
-  dateRange: "Starts 29 August 2026",
-  duration: "6 weeks",
-  delivery: "Live online via Zoom",
-  paymentLink: links.payment,
-  summary: "A practical live programme for building AI-powered automations with n8n, APIs, AI agents and cloud deployment.",
-  tags: ["n8n", "AI workflows", "APIs", "AI agents", "Cloud deployment", "FastAPI"],
-  includes: [
-    "Live interactive classes",
-    "Hands-on weekly projects",
-    "Workflow templates and resources",
-    "Certificate of completion",
-    "Recordings and lifetime resource access",
-    "WhatsApp and community support"
-  ],
-  outcomes: [
-    "Build reliable n8n workflows from scratch",
-    "Connect external tools through APIs and webhooks",
-    "Add AI and LLM steps to business workflows",
-    "Design basic AI agents with tools and memory",
-    "Deploy automation infrastructure in the cloud",
-    "Connect FastAPI services to automation systems"
-  ],
-  phases: [
-    { number: "01", label: "Week 1", title: "Automation Foundations", items: ["Workflow automation principles", "n8n architecture", "Nodes, triggers and webhooks", "Real-world use cases"] },
-    { number: "02", label: "Week 2", title: "APIs and Integrations", items: ["REST API basics", "GET, POST and PUT requests", "Connecting external systems", "First API workflow"] },
-    { number: "03", label: "Week 3", title: "AI and LLM Workflows", items: ["Large language model basics", "Prompt design", "OpenAI and Azure OpenAI connections", "AI-powered workflow builds"] },
-    { number: "04", label: "Week 4", title: "AI Agents in n8n", items: ["Agent concepts", "Tool use", "Memory and reasoning basics", "Support, invoice and assistant agents"] },
-    { number: "05", label: "Week 5", title: "Cloud Deployment", items: ["AWS foundations", "Deploying n8n on EC2", "Storage with S3", "Secrets and environment variables"] },
-    { number: "06", label: "Week 6", title: "Backend and Capstone", items: ["FastAPI basics", "Building an AI API", "Connecting FastAPI to n8n", "Final automation system"] }
-  ]
-};
+/**
+ * What we offer and where each area stands. Status kinds:
+ * "open" (● available now), "dev" (○ in development), "muted" (details to come).
+ * Keep these honest: only mark something "open" if people can sign up today.
+ */
+export const offers = [
+  {
+    key: "tutoring",
+    title: "Tutoring",
+    text: "Grade 11, Grade 12, matric upgrades and university. Group classes or one-on-one, online.",
+    status: { kind: "open", label: "● Taking students" },
+    to: "/tutoring",
+  },
+  {
+    key: "bootcamps",
+    title: "Bootcamps & short courses",
+    text: "Live, practical programmes in AI, automation and programming. Dates and registration on our bootcamp platform.",
+    status: { kind: "open", label: "● On our bootcamp platform" },
+    to: "/events",
+  },
+  {
+    key: "events",
+    title: "Workshops & events",
+    text: "Educational events and hands-on workshops. Dates are announced once confirmed.",
+    status: { kind: "muted", label: "○ Details coming soon" },
+    to: "/events#events",
+  },
+  {
+    key: "organisations",
+    title: "Training for organisations",
+    text: "Workshops for learners, practical technology training for staff, and partnerships with schools and universities.",
+    status: { kind: "open", label: "● Taking enquiries" },
+    to: "/for-organisations",
+  },
+  {
+    key: "edtech",
+    title: "Educational technology",
+    text: "Digital tools for practice, feedback and progress, built from what we see in our classes.",
+    status: { kind: "dev", label: "○ In development" },
+    to: "/edtech",
+  },
+];

@@ -1,5 +1,15 @@
 # Bootcamp Events Integration
 
+> **Status (19 December 2026, website redesign branch).** The website does not
+> register anyone for bootcamps. Registration, listings and certificate
+> verification happen on the bootcamp platform at
+> https://bootcamps.acetheacademia.org. The website links there, and the home and
+> `/events` pages list upcoming bootcamps from `GET /api/v1/discover` (read-only,
+> via `src/lib/bootcampOrganizerClient.js` and `src/components/UpcomingBootcamps.jsx`).
+> The in-site registration form (`src/components/BootcampRegistration.jsx`) and the
+> GitHub JSON approach (`src/lib/bootcampApi.js`) described below are **not used**.
+> They are kept for reference and can be deleted once you agree.
+
 This document explains how the Ace the Academia website connects to the Bootcamp-Organiser repository to display events.
 
 ## How It Works

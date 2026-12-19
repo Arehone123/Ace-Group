@@ -1,84 +1,109 @@
-# Ace Group of Companies — Website
+# Ace the Academia — website
 
-Marketing website for Ace Group of Companies (Ace the Academia), built with
-**React 19**, **React Router 6** and **Vite 6**, and **prerendered to static
-HTML** at build time with [`vite-react-ssg`](https://github.com/Daydreamer-riri/vite-react-ssg)
-so every page is fully crawlable by search engines and AI tools.
+The website for Ace the Academia, a South African education and educational
+technology company: https://acetheacademia.org
 
-## Why static generation
+Built with **React 19**, **React Router 6** and **Vite 6**, and **prerendered
+to static HTML** at build time with
+[`vite-react-ssg`](https://github.com/Daydreamer-riri/vite-react-ssg), so every
+page is fully readable by search engines, link previews and AI tools.
 
-The site is a single-page app, but each route is rendered to a real HTML file
-during the build. That means search engines, social link previews and AI
-crawlers receive complete page content (not an empty `<div id="root">`), while
-visitors still get fast client-side navigation after the first load.
+## Where registration happens
 
-## Pages / routes
+The website itself stores no personal information.
+
+| What | Where |
+| --- | --- |
+| Tutoring | WhatsApp, with a pre-filled message (`/register`, `/tutoring`) |
+| Bootcamps | The bootcamp platform, https://bootcamps.acetheacademia.org (listings, registration, certificates at `/verify`) |
+| Schools, organisations, general questions | WhatsApp or email (`/register`, `/for-organisations`, `/contact`) |
+
+The `/events` and home pages also list upcoming bootcamps live from the
+platform's public API (`GET /api/v1/discover`), after the page loads. If the API
+can't be reached (or the browser blocks the request), the page shows a link to
+the platform instead.
+
+## Pages
 
 | Route | Page |
 | --- | --- |
 | `/` | Home |
-| `/about` | About |
-| `/divisions` | Divisions overview |
-| `/divisions/:slug` | Division detail (education, software-development, ai-automation, ehailing-transportation, educational-technology) |
-| `/tutoring` | Ace the Academia online tutoring |
-| `/events` | AI n8n Automation Bootcamp |
-| `/contact` | Contact (WhatsApp) |
+| `/tutoring` | Online tutoring: subjects, prices, modules, tutors, how to register |
+| `/events` | Bootcamps & events (dark "poster" style) |
+| `/edtech` | Educational technology (in development) |
+| `/for-organisations` | Training for schools and organisations |
+| `/about` | About, founders, story |
+| `/contact` | Contact |
+| `/register` | Registration chooser |
 | `/privacy-policy`, `/terms-of-service`, `/refund-policy`, `/delivery-timeline` | Legal |
+| `/404` | Not found (served by Vercel for unknown paths; `noindex`) |
 
-Site content lives in `src/data/site.js` (company, divisions, bootcamp) and
-`src/data/legal.js` (legal pages). Edit those to update copy.
+Old URLs (`/divisions/*`, `/bootcamps`, `/programmes`) are redirected in
+`vercel.json`.
 
-## Getting started
+## Editing content
+
+| File | What it holds |
+| --- | --- |
+| `src/data/site.js` | Contact details, links, navigation, the offers list and their status labels, WhatsApp messages |
+| `src/data/tutoring.js` | Everything on the tutoring page: subjects, prices, modules, tutors |
+| `src/data/events.js` | Workshops and events (not bootcamps). Add only confirmed events. |
+| `src/data/legal.js` | Legal pages |
+
+Bootcamp details are managed on the bootcamp platform, not in this repository.
+
+## Commands
 
 ```bash
-npm install
-npm run dev
-```
-
-Then open the printed local URL (usually http://localhost:5173).
-
-## Build & preview
-
-```bash
-npm run build     # prerenders every route to static HTML in dist/
+npm ci            # install exactly what's in package-lock.json
+npm run dev       # local development server
+npm run build     # prerender every page to dist/ and write dist/sitemap.xml
+npm run check     # check the built site (domains, titles, links, sitemap, wording)
+npm run lint      # ESLint
 npm run preview   # serve the production build locally
 ```
+
+Run `npm run build && npm run check` before pushing.
 
 ## Project structure
 
 ```
-index.html            App shell + favicon, theme script, Organization JSON-LD
-vite.config.js        Vite + vite-react-ssg config (lists division slugs to prerender)
-vercel.json           Vercel config (cleanUrls)
-public/               Static assets served at the site root
-  favicon.svg/png     Site icons
-  og-image.png        Social share image
-  robots.txt          Crawl rules (welcomes AI crawlers) + sitemap link
-  sitemap.xml         All pages, for search engines
-  llms.txt            Plain-text site summary for AI tools
+index.html                 App shell, favicon, site-wide structured data
+vite.config.js             Vite + vite-react-ssg config
+vercel.json                Vercel config (clean URLs, redirects)
+eslint.config.js           ESLint config
+scripts/
+  generate-sitemap.mjs     Writes dist/sitemap.xml from the built pages
+  check-site.mjs           Checks the built site (npm run check)
+public/
+  fonts/                   Self-hosted Fraunces, Outfit and IBM Plex Mono (with licences)
+  brand/                   Logo and emblem images
+  tutors/                  Tutor photos
+  og-image.png             Social share image
+  robots.txt, llms.txt     Crawl rules and a plain-text summary for AI tools
 src/
-  main.jsx            SSG entry (ViteReactSSG)
-  routes.jsx          Route table
-  Layout.jsx          Shared layout (nav, footer, theme, scroll handling)
-  components/          Nav, Footer, Seo, RouteLink, ContactForm, ThemeToggle, PageHeader
-  pages/              Home, About, Divisions, DivisionDetail, Events, Contact, NotFound, legal/*
-  data/               site.js, legal.js
-  theme.js            Light/dark theme helpers (SSR-safe)
+  main.jsx                 Entry point (ViteReactSSG) and global styles
+  routes.jsx               Route table
+  Layout.jsx               Header, footer, mobile action bar, scroll handling
+  styles/                  tokens.css (colours, fonts), base, layout, components, chrome
+  components/              SiteHeader, SiteFooter, StickyActions, Seo, PageIntro,
+                           Status, WhatsAppForm, UpcomingBootcamps, RouteLink
+  pages/                   One file per page; legal/ for the legal pages
+  data/                    Content (see above)
+  lib/                     bootcampOrganizerClient.js (bootcamp platform API), format.js
 ```
 
-## SEO
+## Environment variables
 
-Per-page `<title>`, meta description, canonical URL and Open Graph / Twitter
-tags are set with the `<Seo>` component (`src/components/Seo.jsx`) and baked
-into each prerendered page. Site-wide `Organization` structured data lives in
-`index.html`.
+| Variable | Used for | Default |
+| --- | --- | --- |
+| `VITE_BOOTCAMP_API_URL` | Bootcamp platform API base URL | `https://bootcamps.acetheacademia.org` |
+
+`.env.development` points this at a local platform (`http://localhost:4010`).
 
 ## Deployment (Vercel)
 
-- **Root Directory:** `my-app`
+- **Root directory:** `my-app`
 - **Framework preset:** Vite
-- **Build command:** `npm run build` (runs `vite-react-ssg build`)
+- **Build command:** `npm run build`
 - **Output directory:** `dist`
-
-`vercel.json` enables `cleanUrls`, so pages are served at extension-less paths
-(e.g. `/about`), and deep links resolve to their prerendered HTML files.
