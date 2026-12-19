@@ -11,5 +11,12 @@
     { "source": "/divisions/ehailing-transportation", "destination": "/", "permanent": true },
     { "source": "/bootcamps", "destination": "/events", "permanent": true },
     { "source": "/programmes", "destination": "/events", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "preview.acetheacademia.org" }],
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    }
   ]
 }
